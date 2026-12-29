@@ -1,6 +1,6 @@
 cask "vivarium" do
-  version "0.3.2"
-  sha256 "ad61ccd304b38b06844afb090a5d5cd7fcd8f2359d3df13fa89877d925c3b5b2"
+  version "0.4.0"
+  sha256 "eb41597eb793981dd82e066a2230650f2fe9863918e77ad4179b22b98995c21c"
 
   url "https://github.com/MarsGotta/vivarium/releases/download/v#{version}/Vivarium-#{version}-arm64.zip"
   name "Vivarium"
