@@ -1,6 +1,6 @@
 cask "vivarium" do
-  version "0.4.0"
-  sha256 "eb41597eb793981dd82e066a2230650f2fe9863918e77ad4179b22b98995c21c"
+  version "0.5.0"
+  sha256 "d5222b623e1eb288dbf6cead0a15efc3280f3f98e6924979fb9cf1e2172430d5"
 
   url "https://github.com/MarsGotta/vivarium/releases/download/v#{version}/Vivarium-#{version}-arm64.zip"
   name "Vivarium"
@@ -21,6 +21,7 @@ cask "vivarium" do
   zap trash: [
     "~/Library/Application Support/app.vivarium.desktop",
     "~/Library/Caches/app.vivarium.desktop",
+    "~/Library/Logs/Vivarium",
     "~/Library/Preferences/app.vivarium.desktop.plist",
     "~/Library/Saved Application State/app.vivarium.desktop.savedState",
     "~/Library/WebKit/app.vivarium.desktop",
